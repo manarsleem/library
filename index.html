@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <!-- داخل home.html أو ملفك الأساسي -->
+<nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-primary" href="#">MyLibrary</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+            aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" href="home.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#categories">Categories</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <!--hero bage-->
+    <div class="hero" >
+    <img src="https://iili.io/FrfBkE7.jpg" alt="FrfBkE7.jpg">
+    <h2 class="mt-4 fw-bold">Read Everytime</h2>
+    <p class="text-muted">Buy and read your favorite book with best price</p>
+    <a href="#categories" class="btn btn-custom">Get Started</a>
+    </div>
+
+  <div class="container py-5" id="categories">
+    <h2 class="text-center mb-4 fw-bold">Explore Book Categories</h2>
+    <div class="row g-4">
+
+      <!-- Horror Books -->
+      <div class="col-md-4">
+        <div class="card category-card">
+          <a href="horror.html">
+            <img src="https://iili.io/FrfJkZX.jpg" alt="FrfJkZX.jpg" class="card-img-top category-image" alt="Horror">
+          </a>
+          <div class="card-body text-center">
+            <h5 class="card-title">كتب الرعب</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mystery Books -->
+      <div class="col-md-4">
+        <div class="card category-card">
+          <a href="mystery.html">
+            <img src="https://iili.io/Frf3j8x.jpg" alt="Frf3j8x.jpg"  class="card-img-top category-image" alt="Mystery">
+          </a>
+          <div class="card-body text-center">
+            <h5 class="card-title">كتب الجريمة والغموض</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- Spacetoon Books -->
+      <div class="col-md-4">
+        <div class="card category-card">
+          <a href="spacetoon.html">
+            <img src="https://iili.io/Frff68b.jpg" alt="Frff68b.jpg" class="card-img-top category-image" alt="Spacetoon">
+          </a>
+          <div class="card-body text-center">
+            <h5 class="card-title">كتب سبيستون</h5>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+    <!-- Contact Form -->
+  <div class="container my-5" id="contact" class="contact">
+    <h2 class="text-center mb-4">Contact Us</h2>
+
+    <form id="contactForm" class="mx-auto" style="max-width: 600px;">
+     <fieldset>
+         <div class="mb-3">
+        <label for="name" class="form-label">Your Name</label>
+        <input type="text" id="name" class="form-control" placeholder="Enter your name" required />
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">Email address</label>
+        <input type="email" id="email" class="form-control" placeholder="Enter your email" required />
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label">Your Message</label>
+        <textarea id="message" class="form-control" rows="4" placeholder="Write your message here..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Send Message</button>
+     </fieldset>
+    </form>
+  </div>
+    <!-- Footer -->
+<footer class="bg-dark text-white py-4 mt-5" id="footer">
+  <div class="container text-center">
+    <p class="mb-2">© 2025 Family Bakery. All rights reserved.</p>
+    <div class="d-flex justify-content-center gap-3">
+      <a href="contact.html" class="text-decoration-none text-light">Contact</a>
+      <a href="#" class="text-decoration-none text-light">Terms</a>
+    </div>
+  </div>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

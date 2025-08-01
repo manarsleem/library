@@ -1,0 +1,88 @@
+<!-- mystery.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>كتب الجريمة والغموض</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+    body {
+      background-color: #fdf6ef;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .book-card img {
+      height: 300px;
+      object-fit:contain;
+      border-radius: 10px;
+    }
+    .book-card:hover {
+      transform: scale(1.03);
+    }
+    .book-card {
+      transition: 0.3s;
+    }
+    .btn-buy {
+      background-color: #6c757d;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container py-5">
+    <h2 class="text-center mb-4 fw-bold">كتب الجريمة والغموض</h2>
+    <div class="row g-4">
+
+      <!-- Book 1 -->
+      <div class="col-md-4">
+        <div class="card book-card">
+          <img src="https://iili.io/FrfkTxe.jpg" alt="FrfkTxe.jpg"  class="card-img-top"/>
+          <div class="card-body">
+            <h5 class="card-title">Murder on the Orient Express</h5>
+            <p class="card-text"><strong>الكاتبة:</strong> أجاثا كريستي</p>
+            <p class="card-text">تحقيق مثير على متن قطار فاخر، يتورط فيه المحقق بوارو في جريمة معقدة.</p>
+            <p class="card-text"><strong>السعر:</strong> 80 جنيه</p>
+            <p class="badge bg-secondary">جريمة وغموض</p>
+            <a href="card.html" class="btn btn-buy w-100 mt-2">Add to cart</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Book 2 -->
+      <div class="col-md-4">
+        <div class="card book-card">
+          <img src="https://iili.io/FrfSl5l.jpg" alt="FrfSl5l.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">And Then There Were None</h5>
+            <p class="card-text"><strong>الكاتبة:</strong> أجاثا كريستي</p>
+            <p class="card-text">عشرة أشخاص يُدعون إلى جزيرة معزولة، وتبدأ الجرائم واحدة تلو الأخرى...</p>
+            <p class="card-text"><strong>السعر:</strong> 75 جنيه</p>
+            <p class="badge bg-secondary">جريمة وغموض</p>
+            <a href="card.html" class="btn btn-buy w-100 mt-2">Add to cart</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Book 3 -->
+      <div class="col-md-4">
+        <div class="card book-card">
+          <img src="https://iili.io/FrfPNdg.jpg" alt="FrfPNdg.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Death on the Nile</h5>
+            <p class="card-text"><strong>الكاتبة:</strong> أجاثا كريستي</p>
+            <p class="card-text">رحلة بحرية تتحول إلى جريمة قتل غامضة في قلب النيل.</p>
+            <p class="card-text"><strong>السعر:</strong> 85 جنيه</p>
+            <p class="badge bg-secondary">جريمة وغموض</p>
+            <a href="card.html" class="btn btn-buy w-100 mt-2">Add to cart</a>
+          </div>
+        </div>
+      </div>
+
+      
+
+    </div>
+  </div>
+
+</body>
+</html>
